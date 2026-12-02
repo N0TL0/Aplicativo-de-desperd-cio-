@@ -1,0 +1,13 @@
+{
+  "background_color": "rgb(12, 125, 234)",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Desperdício zero!",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "DPZ",
+  "start_url": "/",
+  "theme_color": "#c51530",
+  "id": "Trabalho",
+  "description": "Um aplicativo contra o desperdício na escola"
+}
